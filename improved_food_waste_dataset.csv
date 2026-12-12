@@ -1,0 +1,301 @@
+Date,Day,Food_Item,Student_Count,Weather,Event,Prepared,Sold,Leftover
+2026-11-01,Sunday,Rice,95,Cloudy,Yes,79,72,7
+2026-11-01,Sunday,Chapati,95,Cloudy,Yes,68,55,13
+2026-11-01,Sunday,Dal,95,Cloudy,Yes,46,43,3
+2026-11-01,Sunday,Sambar,95,Cloudy,Yes,68,56,12
+2026-11-01,Sunday,Vegetable Curry,95,Cloudy,Yes,37,33,4
+2026-11-01,Sunday,Curd Rice,95,Cloudy,Yes,31,29,2
+2026-11-01,Sunday,Idli,95,Cloudy,Yes,70,62,8
+2026-11-01,Sunday,Dosa,95,Cloudy,Yes,66,58,8
+2026-11-01,Sunday,Poori,95,Cloudy,Yes,48,40,8
+2026-11-01,Sunday,Upma,95,Cloudy,Yes,33,31,2
+2026-11-02,Monday,Rice,259,Sunny,Yes,205,186,19
+2026-11-02,Monday,Chapati,259,Sunny,Yes,198,158,40
+2026-11-02,Monday,Dal,259,Sunny,Yes,155,126,29
+2026-11-02,Monday,Sambar,259,Sunny,Yes,167,140,27
+2026-11-02,Monday,Vegetable Curry,259,Sunny,Yes,131,107,24
+2026-11-02,Monday,Curd Rice,259,Sunny,Yes,92,80,12
+2026-11-02,Monday,Idli,259,Sunny,Yes,214,170,44
+2026-11-02,Monday,Dosa,259,Sunny,Yes,202,167,35
+2026-11-02,Monday,Poori,259,Sunny,Yes,119,107,12
+2026-11-02,Monday,Upma,259,Sunny,Yes,99,95,4
+2026-11-03,Tuesday,Rice,299,Sunny,Yes,265,235,30
+2026-11-03,Tuesday,Chapati,299,Sunny,Yes,216,191,25
+2026-11-03,Tuesday,Dal,299,Sunny,Yes,176,150,26
+2026-11-03,Tuesday,Sambar,299,Sunny,Yes,191,168,23
+2026-11-03,Tuesday,Vegetable Curry,299,Sunny,Yes,118,108,10
+2026-11-03,Tuesday,Curd Rice,299,Sunny,Yes,109,94,15
+2026-11-03,Tuesday,Idli,299,Sunny,Yes,268,214,54
+2026-11-03,Tuesday,Dosa,299,Sunny,Yes,209,181,28
+2026-11-03,Tuesday,Poori,299,Sunny,Yes,156,128,28
+2026-11-03,Tuesday,Upma,299,Sunny,Yes,134,105,29
+2026-11-04,Wednesday,Rice,251,Sunny,Yes,240,190,50
+2026-11-04,Wednesday,Chapati,251,Sunny,Yes,180,149,31
+2026-11-04,Wednesday,Dal,251,Sunny,Yes,153,128,25
+2026-11-04,Wednesday,Sambar,251,Sunny,Yes,139,130,9
+2026-11-04,Wednesday,Vegetable Curry,251,Sunny,Yes,111,94,17
+2026-11-04,Wednesday,Curd Rice,251,Sunny,Yes,92,73,19
+2026-11-04,Wednesday,Idli,251,Sunny,Yes,185,155,30
+2026-11-04,Wednesday,Dosa,251,Sunny,Yes,173,151,22
+2026-11-04,Wednesday,Poori,251,Sunny,Yes,130,124,6
+2026-11-04,Wednesday,Upma,251,Sunny,Yes,97,91,6
+2026-11-05,Thursday,Rice,474,Rainy,Yes,360,335,25
+2026-11-05,Thursday,Chapati,474,Rainy,Yes,284,251,33
+2026-11-05,Thursday,Dal,474,Rainy,Yes,268,228,40
+2026-11-05,Thursday,Sambar,474,Rainy,Yes,301,261,40
+2026-11-05,Thursday,Vegetable Curry,474,Rainy,Yes,192,158,34
+2026-11-05,Thursday,Curd Rice,474,Rainy,Yes,180,150,30
+2026-11-05,Thursday,Idli,474,Rainy,Yes,303,254,49
+2026-11-05,Thursday,Dosa,474,Rainy,Yes,291,255,36
+2026-11-05,Thursday,Poori,474,Rainy,Yes,228,190,38
+2026-11-05,Thursday,Upma,474,Rainy,Yes,196,156,40
+2026-11-06,Friday,Rice,348,Sunny,No,234,215,19
+2026-11-06,Friday,Chapati,348,Sunny,No,217,202,15
+2026-11-06,Friday,Dal,348,Sunny,No,186,154,32
+2026-11-06,Friday,Sambar,348,Sunny,No,217,188,29
+2026-11-06,Friday,Vegetable Curry,348,Sunny,No,129,108,21
+2026-11-06,Friday,Curd Rice,348,Sunny,No,124,96,28
+2026-11-06,Friday,Idli,348,Sunny,No,251,214,37
+2026-11-06,Friday,Dosa,348,Sunny,No,248,193,55
+2026-11-06,Friday,Poori,348,Sunny,No,157,140,17
+2026-11-06,Friday,Upma,348,Sunny,No,120,106,14
+2026-11-07,Saturday,Rice,97,Cloudy,No,71,67,4
+2026-11-07,Saturday,Chapati,97,Cloudy,No,53,46,7
+2026-11-07,Saturday,Dal,97,Cloudy,No,46,42,4
+2026-11-07,Saturday,Sambar,97,Cloudy,No,55,44,11
+2026-11-07,Saturday,Vegetable Curry,97,Cloudy,No,42,34,8
+2026-11-07,Saturday,Curd Rice,97,Cloudy,No,37,30,7
+2026-11-07,Saturday,Idli,97,Cloudy,No,64,51,13
+2026-11-07,Saturday,Dosa,97,Cloudy,No,55,45,10
+2026-11-07,Saturday,Poori,97,Cloudy,No,43,38,5
+2026-11-07,Saturday,Upma,97,Cloudy,No,30,25,5
+2026-11-08,Sunday,Rice,53,Rainy,No,35,30,5
+2026-11-08,Sunday,Chapati,53,Rainy,No,26,23,3
+2026-11-08,Sunday,Dal,53,Rainy,No,23,19,4
+2026-11-08,Sunday,Sambar,53,Rainy,No,24,21,3
+2026-11-08,Sunday,Vegetable Curry,53,Rainy,No,15,13,2
+2026-11-08,Sunday,Curd Rice,53,Rainy,No,13,13,0
+2026-11-08,Sunday,Idli,53,Rainy,No,29,25,4
+2026-11-08,Sunday,Dosa,53,Rainy,No,29,24,5
+2026-11-08,Sunday,Poori,53,Rainy,No,19,18,1
+2026-11-08,Sunday,Upma,53,Rainy,No,14,13,1
+2026-11-09,Monday,Rice,490,Sunny,Yes,400,327,73
+2026-11-09,Monday,Chapati,490,Sunny,Yes,366,328,38
+2026-11-09,Monday,Dal,490,Sunny,Yes,305,241,64
+2026-11-09,Monday,Sambar,490,Sunny,Yes,331,301,30
+2026-11-09,Monday,Vegetable Curry,490,Sunny,Yes,232,199,33
+2026-11-09,Monday,Curd Rice,490,Sunny,Yes,182,154,28
+2026-11-09,Monday,Idli,490,Sunny,Yes,385,294,91
+2026-11-09,Monday,Dosa,490,Sunny,Yes,336,312,24
+2026-11-09,Monday,Poori,490,Sunny,Yes,273,227,46
+2026-11-09,Monday,Upma,490,Sunny,Yes,201,165,36
+2026-11-10,Tuesday,Rice,312,Rainy,Yes,230,214,16
+2026-11-10,Tuesday,Chapati,312,Rainy,Yes,228,180,48
+2026-11-10,Tuesday,Dal,312,Rainy,Yes,150,131,19
+2026-11-10,Tuesday,Sambar,312,Rainy,Yes,212,167,45
+2026-11-10,Tuesday,Vegetable Curry,312,Rainy,Yes,131,108,23
+2026-11-10,Tuesday,Curd Rice,312,Rainy,Yes,119,97,22
+2026-11-10,Tuesday,Idli,312,Rainy,Yes,201,169,32
+2026-11-10,Tuesday,Dosa,312,Rainy,Yes,179,160,19
+2026-11-10,Tuesday,Poori,312,Rainy,Yes,146,129,17
+2026-11-10,Tuesday,Upma,312,Rainy,Yes,105,92,13
+2026-11-11,Wednesday,Rice,348,Cloudy,No,232,212,20
+2026-11-11,Wednesday,Chapati,348,Cloudy,No,224,196,28
+2026-11-11,Wednesday,Dal,348,Cloudy,No,192,165,27
+2026-11-11,Wednesday,Sambar,348,Cloudy,No,188,170,18
+2026-11-11,Wednesday,Vegetable Curry,348,Cloudy,No,141,115,26
+2026-11-11,Wednesday,Curd Rice,348,Cloudy,No,116,96,20
+2026-11-11,Wednesday,Idli,348,Cloudy,No,225,192,33
+2026-11-11,Wednesday,Dosa,348,Cloudy,No,226,199,27
+2026-11-11,Wednesday,Poori,348,Cloudy,No,162,135,27
+2026-11-11,Wednesday,Upma,348,Cloudy,No,115,103,12
+2026-11-12,Thursday,Rice,327,Cloudy,Yes,249,221,28
+2026-11-12,Thursday,Chapati,327,Cloudy,Yes,213,187,26
+2026-11-12,Thursday,Dal,327,Cloudy,Yes,167,157,10
+2026-11-12,Thursday,Sambar,327,Cloudy,Yes,221,197,24
+2026-11-12,Thursday,Vegetable Curry,327,Cloudy,Yes,139,124,15
+2026-11-12,Thursday,Curd Rice,327,Cloudy,Yes,123,114,9
+2026-11-12,Thursday,Idli,327,Cloudy,Yes,253,204,49
+2026-11-12,Thursday,Dosa,327,Cloudy,Yes,236,203,33
+2026-11-12,Thursday,Poori,327,Cloudy,Yes,165,130,35
+2026-11-12,Thursday,Upma,327,Cloudy,Yes,123,111,12
+2026-11-13,Friday,Rice,362,Cloudy,Yes,278,244,34
+2026-11-13,Friday,Chapati,362,Cloudy,Yes,272,219,53
+2026-11-13,Friday,Dal,362,Cloudy,Yes,214,193,21
+2026-11-13,Friday,Sambar,362,Cloudy,Yes,206,189,17
+2026-11-13,Friday,Vegetable Curry,362,Cloudy,Yes,172,152,20
+2026-11-13,Friday,Curd Rice,362,Cloudy,Yes,125,109,16
+2026-11-13,Friday,Idli,362,Cloudy,Yes,280,224,56
+2026-11-13,Friday,Dosa,362,Cloudy,Yes,247,209,38
+2026-11-13,Friday,Poori,362,Cloudy,Yes,180,159,21
+2026-11-13,Friday,Upma,362,Cloudy,Yes,142,119,23
+2026-11-14,Saturday,Rice,40,Cloudy,Yes,35,31,4
+2026-11-14,Saturday,Chapati,40,Cloudy,Yes,29,24,5
+2026-11-14,Saturday,Dal,40,Cloudy,Yes,21,17,4
+2026-11-14,Saturday,Sambar,40,Cloudy,Yes,25,22,3
+2026-11-14,Saturday,Vegetable Curry,40,Cloudy,Yes,18,16,2
+2026-11-14,Saturday,Curd Rice,40,Cloudy,Yes,14,12,2
+2026-11-14,Saturday,Idli,40,Cloudy,Yes,35,29,6
+2026-11-14,Saturday,Dosa,40,Cloudy,Yes,27,25,2
+2026-11-14,Saturday,Poori,40,Cloudy,Yes,20,16,4
+2026-11-14,Saturday,Upma,40,Cloudy,Yes,17,13,4
+2026-11-15,Sunday,Rice,72,Rainy,Yes,47,41,6
+2026-11-15,Sunday,Chapati,72,Rainy,Yes,48,43,5
+2026-11-15,Sunday,Dal,72,Rainy,Yes,30,27,3
+2026-11-15,Sunday,Sambar,72,Rainy,Yes,42,37,5
+2026-11-15,Sunday,Vegetable Curry,72,Rainy,Yes,29,22,7
+2026-11-15,Sunday,Curd Rice,72,Rainy,Yes,21,18,3
+2026-11-15,Sunday,Idli,72,Rainy,Yes,45,38,7
+2026-11-15,Sunday,Dosa,72,Rainy,Yes,41,36,5
+2026-11-15,Sunday,Poori,72,Rainy,Yes,30,28,2
+2026-11-15,Sunday,Upma,72,Rainy,Yes,19,18,1
+2026-11-16,Monday,Rice,317,Sunny,No,247,192,55
+2026-11-16,Monday,Chapati,317,Sunny,No,222,187,35
+2026-11-16,Monday,Dal,317,Sunny,No,143,130,13
+2026-11-16,Monday,Sambar,317,Sunny,No,201,164,37
+2026-11-16,Monday,Vegetable Curry,317,Sunny,No,129,112,17
+2026-11-16,Monday,Curd Rice,317,Sunny,No,124,98,26
+2026-11-16,Monday,Idli,317,Sunny,No,194,176,18
+2026-11-16,Monday,Dosa,317,Sunny,No,181,168,13
+2026-11-16,Monday,Poori,317,Sunny,No,144,131,13
+2026-11-16,Monday,Upma,317,Sunny,No,111,101,10
+2026-11-17,Tuesday,Rice,302,Sunny,Yes,276,225,51
+2026-11-17,Tuesday,Chapati,302,Sunny,Yes,208,174,34
+2026-11-17,Tuesday,Dal,302,Sunny,Yes,169,142,27
+2026-11-17,Tuesday,Sambar,302,Sunny,Yes,193,159,34
+2026-11-17,Tuesday,Vegetable Curry,302,Sunny,Yes,138,116,22
+2026-11-17,Tuesday,Curd Rice,302,Sunny,Yes,110,97,13
+2026-11-17,Tuesday,Idli,302,Sunny,Yes,223,192,31
+2026-11-17,Tuesday,Dosa,302,Sunny,Yes,212,204,8
+2026-11-17,Tuesday,Poori,302,Sunny,Yes,159,132,27
+2026-11-17,Tuesday,Upma,302,Sunny,Yes,119,104,15
+2026-11-18,Wednesday,Rice,333,Sunny,No,252,225,27
+2026-11-18,Wednesday,Chapati,333,Sunny,No,230,177,53
+2026-11-18,Wednesday,Dal,333,Sunny,No,155,144,11
+2026-11-18,Wednesday,Sambar,333,Sunny,No,189,155,34
+2026-11-18,Wednesday,Vegetable Curry,333,Sunny,No,131,119,12
+2026-11-18,Wednesday,Curd Rice,333,Sunny,No,111,86,25
+2026-11-18,Wednesday,Idli,333,Sunny,No,240,202,38
+2026-11-18,Wednesday,Dosa,333,Sunny,No,204,182,22
+2026-11-18,Wednesday,Poori,333,Sunny,No,161,134,27
+2026-11-18,Wednesday,Upma,333,Sunny,No,129,103,26
+2026-11-19,Thursday,Rice,493,Rainy,Yes,357,307,50
+2026-11-19,Thursday,Chapati,493,Rainy,Yes,319,274,45
+2026-11-19,Thursday,Dal,493,Rainy,Yes,272,242,30
+2026-11-19,Thursday,Sambar,493,Rainy,Yes,277,244,33
+2026-11-19,Thursday,Vegetable Curry,493,Rainy,Yes,203,182,21
+2026-11-19,Thursday,Curd Rice,493,Rainy,Yes,202,163,39
+2026-11-19,Thursday,Idli,493,Rainy,Yes,340,296,44
+2026-11-19,Thursday,Dosa,493,Rainy,Yes,287,266,21
+2026-11-19,Thursday,Poori,493,Rainy,Yes,263,222,41
+2026-11-19,Thursday,Upma,493,Rainy,Yes,178,155,23
+2026-11-20,Friday,Rice,399,Rainy,No,275,239,36
+2026-11-20,Friday,Chapati,399,Rainy,No,221,207,14
+2026-11-20,Friday,Dal,399,Rainy,No,194,166,28
+2026-11-20,Friday,Sambar,399,Rainy,No,207,183,24
+2026-11-20,Friday,Vegetable Curry,399,Rainy,No,147,122,25
+2026-11-20,Friday,Curd Rice,399,Rainy,No,127,107,20
+2026-11-20,Friday,Idli,399,Rainy,No,257,234,23
+2026-11-20,Friday,Dosa,399,Rainy,No,208,190,18
+2026-11-20,Friday,Poori,399,Rainy,No,149,127,22
+2026-11-20,Friday,Upma,399,Rainy,No,124,104,20
+2026-11-21,Saturday,Rice,43,Rainy,No,30,24,6
+2026-11-21,Saturday,Chapati,43,Rainy,No,22,19,3
+2026-11-21,Saturday,Dal,43,Rainy,No,16,14,2
+2026-11-21,Saturday,Sambar,43,Rainy,No,19,16,3
+2026-11-21,Saturday,Vegetable Curry,43,Rainy,No,15,13,2
+2026-11-21,Saturday,Curd Rice,43,Rainy,No,11,8,3
+2026-11-21,Saturday,Idli,43,Rainy,No,28,23,5
+2026-11-21,Saturday,Dosa,43,Rainy,No,22,18,4
+2026-11-21,Saturday,Poori,43,Rainy,No,17,13,4
+2026-11-21,Saturday,Upma,43,Rainy,No,10,9,1
+2026-11-22,Sunday,Rice,82,Sunny,No,52,46,6
+2026-11-22,Sunday,Chapati,82,Sunny,No,56,46,10
+2026-11-22,Sunday,Dal,82,Sunny,No,36,31,5
+2026-11-22,Sunday,Sambar,82,Sunny,No,47,43,4
+2026-11-22,Sunday,Vegetable Curry,82,Sunny,No,32,24,8
+2026-11-22,Sunday,Curd Rice,82,Sunny,No,26,23,3
+2026-11-22,Sunday,Idli,82,Sunny,No,56,48,8
+2026-11-22,Sunday,Dosa,82,Sunny,No,47,43,4
+2026-11-22,Sunday,Poori,82,Sunny,No,38,33,5
+2026-11-22,Sunday,Upma,82,Sunny,No,27,22,5
+2026-11-23,Monday,Rice,442,Rainy,Yes,342,282,60
+2026-11-23,Monday,Chapati,442,Rainy,Yes,271,225,46
+2026-11-23,Monday,Dal,442,Rainy,Yes,249,195,54
+2026-11-23,Monday,Sambar,442,Rainy,Yes,252,224,28
+2026-11-23,Monday,Vegetable Curry,442,Rainy,Yes,179,164,15
+2026-11-23,Monday,Curd Rice,442,Rainy,Yes,167,147,20
+2026-11-23,Monday,Idli,442,Rainy,Yes,366,287,79
+2026-11-23,Monday,Dosa,442,Rainy,Yes,242,226,16
+2026-11-23,Monday,Poori,442,Rainy,Yes,220,192,28
+2026-11-23,Monday,Upma,442,Rainy,Yes,171,132,39
+2026-11-24,Tuesday,Rice,447,Rainy,No,322,262,60
+2026-11-24,Tuesday,Chapati,447,Rainy,No,231,212,19
+2026-11-24,Tuesday,Dal,447,Rainy,No,235,196,39
+2026-11-24,Tuesday,Sambar,447,Rainy,No,235,200,35
+2026-11-24,Tuesday,Vegetable Curry,447,Rainy,No,179,147,32
+2026-11-24,Tuesday,Curd Rice,447,Rainy,No,160,130,30
+2026-11-24,Tuesday,Idli,447,Rainy,No,252,219,33
+2026-11-24,Tuesday,Dosa,447,Rainy,No,241,214,27
+2026-11-24,Tuesday,Poori,447,Rainy,No,170,152,18
+2026-11-24,Tuesday,Upma,447,Rainy,No,133,123,10
+2026-11-25,Wednesday,Rice,296,Rainy,No,197,173,24
+2026-11-25,Wednesday,Chapati,296,Rainy,No,162,152,10
+2026-11-25,Wednesday,Dal,296,Rainy,No,134,111,23
+2026-11-25,Wednesday,Sambar,296,Rainy,No,133,124,9
+2026-11-25,Wednesday,Vegetable Curry,296,Rainy,No,101,88,13
+2026-11-25,Wednesday,Curd Rice,296,Rainy,No,81,70,11
+2026-11-25,Wednesday,Idli,296,Rainy,No,176,148,28
+2026-11-25,Wednesday,Dosa,296,Rainy,No,174,160,14
+2026-11-25,Wednesday,Poori,296,Rainy,No,125,104,21
+2026-11-25,Wednesday,Upma,296,Rainy,No,84,72,12
+2026-11-26,Thursday,Rice,474,Rainy,Yes,347,290,57
+2026-11-26,Thursday,Chapati,474,Rainy,Yes,290,265,25
+2026-11-26,Thursday,Dal,474,Rainy,Yes,241,217,24
+2026-11-26,Thursday,Sambar,474,Rainy,Yes,263,226,37
+2026-11-26,Thursday,Vegetable Curry,474,Rainy,Yes,182,149,33
+2026-11-26,Thursday,Curd Rice,474,Rainy,Yes,160,146,14
+2026-11-26,Thursday,Idli,474,Rainy,Yes,319,295,24
+2026-11-26,Thursday,Dosa,474,Rainy,Yes,288,240,48
+2026-11-26,Thursday,Poori,474,Rainy,Yes,199,182,17
+2026-11-26,Thursday,Upma,474,Rainy,Yes,150,133,17
+2026-11-27,Friday,Rice,294,Sunny,No,182,169,13
+2026-11-27,Friday,Chapati,294,Sunny,No,187,154,33
+2026-11-27,Friday,Dal,294,Sunny,No,146,124,22
+2026-11-27,Friday,Sambar,294,Sunny,No,157,133,24
+2026-11-27,Friday,Vegetable Curry,294,Sunny,No,112,93,19
+2026-11-27,Friday,Curd Rice,294,Sunny,No,106,89,17
+2026-11-27,Friday,Idli,294,Sunny,No,201,163,38
+2026-11-27,Friday,Dosa,294,Sunny,No,188,168,20
+2026-11-27,Friday,Poori,294,Sunny,No,141,112,29
+2026-11-27,Friday,Upma,294,Sunny,No,104,95,9
+2026-11-28,Saturday,Rice,46,Cloudy,Yes,37,32,5
+2026-11-28,Saturday,Chapati,46,Cloudy,Yes,33,25,8
+2026-11-28,Saturday,Dal,46,Cloudy,Yes,25,22,3
+2026-11-28,Saturday,Sambar,46,Cloudy,Yes,32,27,5
+2026-11-28,Saturday,Vegetable Curry,46,Cloudy,Yes,18,15,3
+2026-11-28,Saturday,Curd Rice,46,Cloudy,Yes,14,12,2
+2026-11-28,Saturday,Idli,46,Cloudy,Yes,33,30,3
+2026-11-28,Saturday,Dosa,46,Cloudy,Yes,33,26,7
+2026-11-28,Saturday,Poori,46,Cloudy,Yes,20,18,2
+2026-11-28,Saturday,Upma,46,Cloudy,Yes,12,11,1
+2026-11-29,Sunday,Rice,71,Sunny,Yes,56,54,2
+2026-11-29,Sunday,Chapati,71,Sunny,Yes,58,47,11
+2026-11-29,Sunday,Dal,71,Sunny,Yes,37,30,7
+2026-11-29,Sunday,Sambar,71,Sunny,Yes,45,37,8
+2026-11-29,Sunday,Vegetable Curry,71,Sunny,Yes,29,23,6
+2026-11-29,Sunday,Curd Rice,71,Sunny,Yes,27,23,4
+2026-11-29,Sunday,Idli,71,Sunny,Yes,47,43,4
+2026-11-29,Sunday,Dosa,71,Sunny,Yes,47,44,3
+2026-11-29,Sunday,Poori,71,Sunny,Yes,31,28,3
+2026-11-29,Sunday,Upma,71,Sunny,Yes,26,24,2
+2026-11-30,Monday,Rice,378,Rainy,Yes,324,251,73
+2026-11-30,Monday,Chapati,378,Rainy,Yes,257,211,46
+2026-11-30,Monday,Dal,378,Rainy,Yes,192,176,16
+2026-11-30,Monday,Sambar,378,Rainy,Yes,194,180,14
+2026-11-30,Monday,Vegetable Curry,378,Rainy,Yes,157,134,23
+2026-11-30,Monday,Curd Rice,378,Rainy,Yes,154,122,32
+2026-11-30,Monday,Idli,378,Rainy,Yes,274,243,31
+2026-11-30,Monday,Dosa,378,Rainy,Yes,275,222,53
+2026-11-30,Monday,Poori,378,Rainy,Yes,158,145,13
+2026-11-30,Monday,Upma,378,Rainy,Yes,127,113,14

@@ -1,0 +1,6 @@
+Food_Item,Organisation,Matched_Quantity,Distance_km,Priority,Estimated_Time_Min,Delivery_Priority,Delivery_Status
+Rice,Food Centre D,20,1,1,3.0,High,Pending
+Rice,Orphanage A,30,2,1,6.0,High,Pending
+Idli,Old Age Home B,20,3,2,9.0,Medium,Accepted
+Dal,NGO E,15,4,2,12.0,Medium,Delivered
+Chapati,NGO C,25,5,2,15.0,Low,Delivered
